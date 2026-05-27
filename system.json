@@ -1,0 +1,27 @@
+{
+  "system": "ai-agents",
+  "role": "module",
+  "related": [
+    "agent-planner",
+    "agent-executor",
+    "agent-evaluator",
+    "agent-router",
+    "agent-orchestrator",
+    "agent-monitor",
+    "agent-builder",
+    "agent-memory"
+  ],
+  "quality": {
+    "typeSafety": 1,
+    "exportCompleteness": 0.7,
+    "documentationDensity": 1,
+    "testPresence": 1,
+    "overallScore": 0.91,
+    "passed": true,
+    "evaluatedAt": "2026-05-27T16:13:45.444Z"
+  },
+  "regressionReport": {
+    "regressionDetected": false,
+    "regressions": []
+  }
+}
